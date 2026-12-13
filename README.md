@@ -40,11 +40,11 @@
 
 除了知末智云，我也在做策略研究、行情查询和工程写作。
 
-| 项目 | 可以做什么 |
-| --- | --- |
-| [Arena](https://arena.zmzai.cloud) | 在相同的行情和交易条件下比较策略回测结果 |
-| [Data](https://data.zmzai.cloud) | 查询 A 股和加密货币的最新报价与历史行情 |
-| [Muzhi 牧之](https://muzhi.zmzai.cloud) | 阅读工程实践文章，跟着课程搭建 Agent |
+| 项目 | 可以做什么 | 源码 |
+| --- | --- | --- |
+| [Arena](https://arena.zmzai.cloud) | 在相同的行情和交易条件下比较策略回测结果 | [zmzai-arena](https://github.com/Ulanxx/zmzai-arena) |
+| [Data](https://data.zmzai.cloud) | 查询 A 股和加密货币的最新报价与历史行情 | [zmzai-data](https://github.com/Ulanxx/zmzai-data) |
+| [Muzhi 牧之](https://muzhi.zmzai.cloud) | 阅读工程实践文章，跟着课程搭建 Agent | [muzhi](https://github.com/Ulanxx/muzhi) |
 
 ## 技术关注
 
