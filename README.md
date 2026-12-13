@@ -1,8 +1,8 @@
 <p align="center">
-  <sub>知末智云 · 自托管 AI 产品系统</sub>
+  <sub>牧之</sub>
 </p>
 
-<h1 align="center">zmzai · 知末智云</h1>
+<h1 align="center">Ulanxx</h1>
 
 <p align="center">
   <code>Agent Framework</code> · <code>Desktop Workbench</code> · <code>Relay</code> · <code>Sandbox</code> · <code>MCP</code> · <code>Knowledge Product</code>
@@ -26,16 +26,25 @@
 
 > 知其末梢，智在云端。
 
-我在做一套可独立部署的 AI 产品系统。它长成三层：**内核**（agent-framework、theme、contracts）负责会话、权限、工具与协议；**平台**（Relay、Auth、Sandbox、Billing）负责模型、身份、执行与结算；**产品**（Lectern、Agent、Arena、牧之、Data、Memory）把能力交付到桌面和浏览器。重点不是把功能堆在一个 demo 里，而是把链路跑成闭环：登录、调用、执行、留痕、结算、恢复。
+## ZMZAI · 知末智云
 
-## 正在做
+我在做一套可独立部署的 AI 产品系统。在 [WorkOS](https://workos.zmzai.cloud) 里研究问题、执行任务，在 [ZMZAI Code](https://lectern.zmzai.cloud) 里修改和测试本地代码。Relay 负责模型调用，Sandbox 提供隔离执行环境，Memory 保存跨会话的项目记忆。
 
 - **[Relay](https://github.com/zmzai-cloud/relay)** — 自托管 LLM API 中转站 · OpenAI 兼容 · 多渠道路由 · 按 token 计费（已开源）
-- **[Lectern](https://github.com/zmzai-cloud/zmzai-lectern)** — 桌面 Agent 工作台 · 云端推理，本机执行
+- **[ZMZAI Code](https://github.com/zmzai-cloud/zmzai-code)** — 桌面 Agent 工作台 · 云端推理，本机执行
 - **[@zmzai/agent-framework](https://www.npmjs.com/package/@zmzai/agent-framework)** — coding agent 内核 · sessions / permissions / tools / events
-- **[牧之](https://github.com/zmzai-cloud/muzhi)** — 自托管知识付费站与内容交付
 
-产品矩阵与全部仓库 → **[@zmzai-cloud](https://github.com/zmzai-cloud)**
+[查看 ZMZAI 的产品与仓库 →](https://github.com/zmzai-cloud)
+
+## Ulanxx 生态
+
+除了知末智云，我也在做策略研究、行情查询和工程写作。
+
+| 项目 | 可以做什么 |
+| --- | --- |
+| [Arena](https://arena.zmzai.cloud) | 在相同的行情和交易条件下比较策略回测结果 |
+| [Data](https://data.zmzai.cloud) | 查询 A 股和加密货币的最新报价与历史行情 |
+| [Muzhi 牧之](https://muzhi.zmzai.cloud) | 阅读工程实践文章，跟着课程搭建 Agent |
 
 ## 技术关注
 
