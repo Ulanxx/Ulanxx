@@ -24,4 +24,4 @@
 
 [**Blog**](https://github.com/Ulanxx/blog) 是我的写作站点，收录了[实践教程](https://blog.zmzai.cloud/docs)和 [AI 每日精选](https://blog.zmzai.cloud/daily)。
 
-其他实验 · [Temporal 工作流引擎](https://github.com/Ulanxx/temporal-workflow-engine) 和基于 DeepAgents 的 [Nightforge](https://github.com/Ulanxx/Nightforge)。
+我还用 [Temporal 工作流引擎](https://github.com/Ulanxx/temporal-workflow-engine) 做过浏览器操作、脚本执行和人工审批的编排实验。
