@@ -23,5 +23,3 @@
 [**Arena**](https://arena.zmzai.cloud) 用相同的行情数据比较不同策略的回测结果。[**Data**](https://data.zmzai.cloud) 提供 A 股和加密资产行情。两者共用一个[代码仓库](https://github.com/Ulanxx/zmzai-arena)。
 
 [**Blog**](https://github.com/Ulanxx/blog) 是我的写作站点，收录了[实践教程](https://blog.zmzai.cloud/docs)和 [AI 每日精选](https://blog.zmzai.cloud/daily)。
-
-我还用 [Temporal 工作流引擎](https://github.com/Ulanxx/temporal-workflow-engine) 做过浏览器操作、脚本执行和人工审批的编排实验。
