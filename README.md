@@ -1,78 +1,27 @@
-<h1 align="center">牧之 · Muzhi</h1>
+![牧之 Muzhi · 知其末梢，智在云端。](./assets/muzhi.svg)
 
-<p align="center">
-  <strong>构建可运行、可部署、可持续演进的 AI 工程系统</strong>
-</p>
+你好，我是牧之。我在杭州做 [知末智云 ZMZAI](https://zmzai.cloud)，开发可以自托管的 AI 工具。
 
-<p align="center">
-  <a href="https://zmzai.cloud">Web</a>
-  · <a href="https://lectern.zmzai.cloud">ZMZAI Code</a>
-  · <a href="https://github.com/zmzai-cloud">Open Source</a>
-  · <a href="https://muzhi.zmzai.cloud">Engineering Blog</a>
-  · <a href="mailto:mifindxuan@gmail.com">Email</a>
-</p>
+**怎么知道 Agent 把事情做对了？** 我希望它改完代码，能把改动和测试结果摆在一起。万一写文件时断了线，我说「继续」，它会先检查上次写到了哪里。
 
-<p align="center">
-  <code>AI Agent</code>
-  <code>Agent Framework</code>
-  <code>TypeScript</code>
-  <code>Temporal</code>
-  <code>MCP</code>
-  <code>Sandbox</code>
-  <code>Developer Tools</code>
-</p>
+[工程博客](https://blog.zmzai.cloud/blog) · [开源项目](https://github.com/zmzai-cloud) · [邮件联系](mailto:mifindxuan@gmail.com)
 
----
+## 正在做的项目
 
-## 关于我
+- **[WorkOS](https://workos.zmzai.cloud)** · 在浏览器里交代任务、查看执行过程，把研究结果整理成笔记。[源码](https://github.com/zmzai-cloud/zmzai-workos)
+- **[ZMZAI Code](https://code.zmzai.cloud)** · 在桌面上打开本地项目，让 Agent 改代码、跑测试，逐处检查改动。[源码](https://github.com/zmzai-cloud/zmzai-code)
+- **[Relay](https://github.com/zmzai-cloud/relay)** 负责模型路由和用量统计，**[Sandbox](https://github.com/zmzai-cloud/zmzai-sandbox)** 提供隔离的代码执行环境。
 
-我在 [知末智云 ZMZAI](https://zmzai.cloud) 研究 AI 工程化与智能体系统，关注如何把模型能力真正落到可执行、可观察、可管理的产品工作流中。
+## 工程笔记
 
-> 知其末梢，智在云端。
+- [任务断了，Agent 该从哪一步继续？](https://blog.zmzai.cloud/blog/agent-resume)　从一条写了两遍的发布记录说起。
+- [怎样判断 AI 改对了代码？](https://blog.zmzai.cloud/blog/code-first-diff)　用两条测试，检查空白标题和本该保留的空格。
+- [Agent 引用的是「周五」，网页怎么高亮了「到周」？](https://blog.zmzai.cloud/blog/engineering-2026-12-15)　一个表情符号暴露了 Python 和 JavaScript 的下标差异。
 
-当前主要围绕四件事：
+## Ulanxx 生态
 
-- **Agent Framework**：Sessions、Permissions、Tools、Events 与可扩展执行内核
-- **Agent Workbench**：云端推理、本机执行的桌面开发工作台
-- **Relay & Sandbox**：统一模型接口、隔离执行环境与可靠任务编排
-- **Knowledge Product**：把工程实践、策略研究和行情数据产品化
+[**Arena**](https://arena.zmzai.cloud) 用相同的行情数据比较不同策略的回测结果。[**Data**](https://data.zmzai.cloud) 提供 A 股和加密资产行情。两者共用一个[代码仓库](https://github.com/Ulanxx/zmzai-arena)。
 
-## 重点项目
+[**Blog**](https://github.com/Ulanxx/blog) 是我的写作站点，收录了[实践教程](https://blog.zmzai.cloud/docs)和 [AI 每日精选](https://blog.zmzai.cloud/daily)。
 
-| 项目 | 方向 | 链接 |
-| --- | --- | --- |
-| ZMZAI | 可独立部署的 AI 产品系统与工程平台 | [产品首页](https://zmzai.cloud) |
-| ZMZAI Code | 桌面 Agent 工作台，云端推理、本机执行 | [Lectern](https://lectern.zmzai.cloud) · [源码](https://github.com/zmzai-cloud/zmzai-code) |
-| Agent Framework | Coding agent 内核：sessions / permissions / tools / events | [源码](https://github.com/zmzai-cloud/agent-framework) · [npm](https://www.npmjs.com/package/@zmzai/agent-framework) |
-| Relay | 自托管 OpenAI-compatible 模型中转与多渠道路由 | [源码](https://github.com/zmzai-cloud/relay) |
-| Temporal Workflow Engine | Browser、Script、HTTP 与 Approval 步骤编排 | [源码](https://github.com/Ulanxx/temporal-workflow-engine) |
-| Nightforge | 基于 DeepAgents 的通用智能体实验平台 | [源码](https://github.com/Ulanxx/Nightforge) |
-
-## ZMZAI 生态
-
-| 产品 | 可以做什么 | 链接 |
-| --- | --- | --- |
-| Arena | 在相同行情与交易条件下比较策略回测结果 | [在线体验](https://arena.zmzai.cloud) · [源码](https://github.com/Ulanxx/zmzai-arena) |
-| Data | 查询 A 股与加密资产的报价和历史行情 | [在线体验](https://data.zmzai.cloud) · [源码](https://github.com/Ulanxx/zmzai-data) |
-| Muzhi | 阅读工程实践文章，学习 Agent 系统的搭建方法 | [阅读](https://muzhi.zmzai.cloud) · [源码](https://github.com/Ulanxx/muzhi) |
-| Blog | 浏览 AI 工程笔记与每日精选 | [阅读](https://blog.zmzai.cloud) · [源码](https://github.com/Ulanxx/blog) |
-
-<p align="center">
-  <img src="./assets/zmzai-architecture.svg" alt="ZMZAI 架构：Cloud Agent 与桌面 Lectern 共用 Agent Framework，通过 Relay 调用模型，执行落在 Cloud Sandbox 或本机" />
-</p>
-
-## 技术栈
-
-```text
-语言与框架    TypeScript · Node.js · NestJS · Next.js · Vue
-模型与智能体  Agent Framework · MCP · LangChain / LangGraph · DeepAgents
-执行与编排    Temporal · Sandbox · Playwright · Browser Automation · SSE
-工程方向      Event Sourcing · Developer Tools · Self-Hosting · Billing
-数据与产品    A 股 / 加密行情 · 策略回测 · Knowledge Platform
-```
-
----
-
-<p align="center">
-  <sub>ZMZAI · 知末智云 · 署名 牧之</sub>
-</p>
+其他实验 · [Temporal 工作流引擎](https://github.com/Ulanxx/temporal-workflow-engine) 和基于 DeepAgents 的 [Nightforge](https://github.com/Ulanxx/Nightforge)。

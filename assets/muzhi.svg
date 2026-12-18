@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="216" viewBox="0 0 960 216" role="img" aria-labelledby="title desc">
+  <title id="title">牧之 Muzhi · 知其末梢，智在云端。</title>
+  <desc id="desc">杭州西湖，远山托着一轮红日，一叶小舟划过雷峰塔前的湖面。</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#e1e9e5"/>
+      <stop offset=".7" stop-color="#faf6e9"/>
+      <stop offset="1" stop-color="#d3e2de"/>
+    </linearGradient>
+    <linearGradient id="mist" x2="0" y2="1">
+      <stop stop-color="#789995"/>
+      <stop offset="1" stop-color="#e3e9df"/>
+    </linearGradient>
+    <linearGradient id="paper">
+      <stop stop-color="#f8f6ed"/>
+      <stop offset=".32" stop-color="#f8f6ed" stop-opacity=".96"/>
+      <stop offset=".61" stop-color="#f8f6ed" stop-opacity="0"/>
+    </linearGradient>
+    <g id="eaves">
+      <path d="M-23 -3 Q-18 0 -11 -3 L-7 -6 H7 L11 -3 Q18 0 23 -3 L18 1 H-18Z"/>
+      <path d="M-13 0 H13 V7 H-13Z M-18 6 H18 V8 H-18Z"/>
+      <path stroke="#dde3d5" stroke-width="1.5" d="M-10 2v3 M-6 2v3 M-2 2v3 M2 2v3 M6 2v3 M10 2v3"/>
+    </g>
+    <path id="pine" d="M0 0l-3 6h2l-5 6 3-1-6 7 5-1-7 7 10-2v6h2v-6l9 2-6-7 4 1-5-7 3 1-5-6h2Z"/>
+    <g id="grove">
+      <use href="#pine" transform="translate(0 7) scale(.6)"/>
+      <use href="#pine" transform="translate(8 -2) scale(.83)"/>
+      <use href="#pine" x="18"/>
+      <use href="#pine" transform="translate(26 7) scale(.5)"/>
+      <use href="#pine" transform="translate(32 4) scale(.7)"/>
+    </g>
+  </defs>
+
+  <rect width="960" height="216" fill="url(#sky)"/>
+  <circle cx="656" cy="83" r="41" fill="#e76148"/>
+  <path fill="#fbf7ed" opacity=".7" d="M550 73l123 -2 43 2Z M630 83l139 -3 -45 3Z M583 90h87l-27 2Z"/>
+  <!-- West Lake, looking toward the pagoda -->
+  <path fill="#c0d1ca" d="M242 117Q303 64 339 88T416 91L451 66Q463 55 481 67L544 103 590 93 614 107 655 98 691 110 770 79 830 95 926 28 960 22V153H242Z"/>
+  <path fill="url(#mist)" d="M168 112L299 82Q335 69 375 97L412 118Q445 122 484 97L527 78Q537 75 547 81L592 105 623 110 669 131 750 100 804 105 841 89 879 83 943 48 960 44V158H168Z"/>
+  <path fill="#84a19c" d="M266 155L421 116 495 138Q548 100 590 126L648 144 716 128 783 135 835 106 866 111 918 82 960 79V158Z"/>
+  <path fill="#587e7b" d="M290 160Q336 83 425 126L462 141 503 144 527 153 586 158Z M573 160L639 150 673 136Q712 111 748 125L791 145 844 152 900 158Z"/>
+  <path fill="#f7f5e8" opacity=".65" d="M215 142l243 -3 81 3Z M499 149l135 -3 -19 3Z M635 129l102 -2 -36 2Z"/>
+  <g fill="#24484a">
+    <g transform="translate(791 57)">
+      <path d="M0 -27L2 -14Q3 -7 19 -3L13 0H-13L-19 -3Q-3 -7 -2 -14Z"/>
+      <use href="#eaves" transform="scale(.77)"/>
+      <use href="#eaves" transform="translate(0 10) scale(.83)"/>
+      <use href="#eaves" transform="translate(0 21) scale(.89)"/>
+      <use href="#eaves" transform="translate(0 33) scale(.95)"/>
+      <use href="#eaves" y="46"/>
+      <path d="M-15 53h30v12h-30Z"/>
+    </g>
+    <use href="#grove" transform="translate(734 118) scale(.65)"/>
+    <use href="#grove" transform="translate(759 103) scale(.75)"/>
+    <use href="#grove" transform="translate(807 99) scale(.79)"/>
+    <use href="#grove" transform="translate(837 114) scale(.6)"/>
+    <use href="#grove" transform="translate(858 92)"/>
+    <use href="#grove" transform="translate(894 78) scale(1.4)"/>
+    <use href="#grove" transform="translate(942 48) scale(1.8)"/>
+    <path d="M645 160Q699 155 732 136T793 116L818 113 843 129 862 118 899 102 923 98 960 74V161Z"/>
+  </g>
+  <path fill="#122f33" d="M783 161L830 152 859 153 877 139 892 136 901 124 928 118 946 111 960 109V161Z"/>
+  <!-- Reflections and a single scull -->
+  <path fill="#789a97" opacity=".48" d="M960 162H623L960 168Z M714 171l174 -2 72 3Z M744 176h91l-25 2Z M960 178l-120 6 120 -2Z M782 186l62 -2 -26 3Z M330 163l227 -1 -161 5Z M431 172l92 -2 -41 3Z M880 195l80 -5v3Z"/>
+  <path fill="#e99974" opacity=".85" d="M614 165l77 -2 -20 3Z M636 171l50 -2 -23 3Z M629 176h42l-22 2Z M649 182l33 -2 -10 2Z M635 189l31 -2 -12 3Z M652 197h14l-12 2Z"/>
+  <g fill="#19373a">
+    <path d="M490 182Q524 190 568 181L557 189H503Z M525 185Q529 162 549 170Q555 172 557 184Z M510 184l3 -12 3 -1 5 13Z M508 171l6 -4 6 4Z"/>
+    <path stroke="#19373a" stroke-width="1.6" d="M519 175l-27 18 M513 175l-4 6"/>
+    <path opacity=".5" d="M475 192l118 -2 -34 3Z M493 196h63l-14 2Z"/>
+    <path d="M497 47q8 -3 13 2 3 -8 13 -8 -8 2 -12 11 -6 -6 -14 -5Z M536 33q5 -1 9 3 3 -5 9 -4 -5 1 -9 6 -4 -4 -9 -5Z M551 56q5 -2 9 1 2 -6 8 -6 -6 3 -7 9 -5 -4 -10 -4Z"/>
+  </g>
+  <rect width="960" height="216" fill="url(#paper)"/>
+  <g fill="#183638" font-family="Songti SC, STSong, Noto Serif CJK SC, SimSun, serif">
+    <text x="46" y="116" font-size="74" font-weight="700" letter-spacing="4">牧之</text>
+    <text x="221" y="113" font-family="Georgia, Times New Roman, serif" font-size="54" font-style="italic">Muzhi</text>
+    <text x="51" y="164" font-size="22" letter-spacing="4">知其末梢，智在云端。</text>
+  </g>
+</svg>
